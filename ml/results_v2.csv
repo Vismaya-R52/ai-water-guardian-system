@@ -1,0 +1,8 @@
+detector,precision,recall,f1,false_alarm_min_per_day,events_found,events_total,median_delay_min
+A fixed threshold,0.359,0.271,0.309,17.718,38,105,9.0
+B isolation forest,0.272,0.166,0.207,16.267,76,105,1.0
+"C adaptive, no schedule",0.142,0.288,0.19,63.985,60,105,9.0
+D schedule-aware (static),0.869,0.571,0.689,3.154,47,105,9.0
+E schedule-aware (adaptive),0.861,0.57,0.686,3.369,46,105,9.0
+R sensor rules only,0.825,0.21,0.335,1.631,38,105,4.0
+F = E + sensor rules,0.849,0.767,0.806,5.0,78,105,9.0
