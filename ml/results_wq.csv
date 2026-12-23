@@ -1,0 +1,3 @@
+detector,precision,recall,f1,false_alarm_min_per_day,events_found
+A fixed limits,1.0,0.161,0.278,0.0,tds_jump:0/4 ph_shift:2/2 turbidity_spike:1/1
+B school baseline,0.999,0.953,0.975,0.02,tds_jump:4/4 ph_shift:2/2 turbidity_spike:1/1
