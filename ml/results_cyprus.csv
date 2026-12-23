@@ -1,0 +1,7 @@
+area,alerts,matched,matched_frac,chance_frac
+Area_1,2,2,1.0,0.46
+Area_2,3,1,0.33,0.62
+Area_3,6,5,0.83,0.89
+Area_4,3,1,0.33,0.32
+Area_5,4,1,0.25,0.16
+Area_6,5,3,0.6,0.4
