@@ -132,7 +132,7 @@ def event_stats(te, pred):
 
 def main():
     df = pd.read_csv(DATA, parse_dates=["timestamp"])
-    cut_day = int(df["timestamp"].dt.normalize().nunique() / 5 * 0.7)
+    cut_day = int(df["timestamp"].dt.normalize().nunique() * 0.7)
     tot, rows_type, shift_rows = {}, {}, {}
     for sid, g0 in df.groupby("school_id"):
         g = prep(g0)
